@@ -1,12 +1,21 @@
+<p align="center">
+  <img src="./assets/side-quest-hero.svg" width="100%" alt="Zeinab Tarek, mobile engineer and AI postgraduate. A coffee-powered robot stands in a neon mountain landscape.">
+</p>
+
 # Hi, I’m Zeinab. I took the scenic route. ☕
 
 **Flutter engineer for Android & iOS · Mobile Application Lead · Postgraduate student (MSc in Artificial Intelligence, in progress)**
 
-My career plan was to have a career plan. Instead, I built mobile apps, taught software development, and started making AI agents call tools. I like to play with a new idea, test what happens when I use it wrong, and follow whatever question comes up next. Sometimes that becomes a project. Sometimes it becomes six open tabs and a second espresso I describe as “still my first coffee.”
+My career plan was to have a career plan. Then I built mobile apps, taught software development, and got curious about what happens if you give an AI assistant tools. I like a good prototype, a bug I can actually reproduce, and a second espresso I can argue is still my first coffee.
 
-🇪🇬 **Egypt** is where I’m from. Work took me through 🇯🇴 **Jordan**, 🇸🇦 **Saudi Arabia**, and 🇦🇪 **the UAE**, where I’m now based in **Abu Dhabi**.
+🇦🇪 **UAE** · 🇸🇦 **Saudi Arabia** · 🇯🇴 **Jordan** · 🇪🇬 **Egypt**  
+Based in **Abu Dhabi**. From Egypt, with work chapters in Jordan, Saudi Arabia, and the UAE.
 
-[LinkedIn](https://www.linkedin.com/in/zeinab-tarek-3538271b1/) · [Browse my repositories](https://github.com/zeinabtareek?tab=repositories) · [See what I’m experimenting with](#the-side-quest-lab)
+[LinkedIn](https://www.linkedin.com/in/zeinab-tarek-3538271b1/) · [Repositories](https://github.com/zeinabtareek?tab=repositories) · [Side Quest Lab](#the-side-quest-lab)
+
+<p align="center">
+  <img src="./assets/side-quest-stack.svg" width="100%" alt="Flutter and Android/iOS; Python with FastAPI and Pydantic; AI agents with OpenAI and Ollama; SQL and streaming.">
+</p>
 
 ## What I do when it’s not a side quest
 
@@ -25,12 +34,21 @@ I build **Flutter and Dart apps for Android and iOS**. I’ve worked on governme
 
 These are hands-on experiments and learning projects. My professional experience is in mobile engineering and technical delivery.
 
-## 🎓 Diplomas
+## 🎓 The learning timeline
+
+<p align="center">
+  <img src="./assets/side-quest-timeline.svg" width="100%" alt="Learning timeline: Full-Stack Development in 2018, Software Quality and Testing in 2019, Flutter Development in 2020, Data Science in 2024, and MSc in Artificial Intelligence in progress.">
+</p>
+
+<details>
+<summary>Diplomas, in plain text</summary>
 
 1. **Full-Stack Development** · 2018
 2. **Software Quality & Testing** · 2019
 3. **Flutter Development** · 2020
 4. **Data Science** · 2024
+
+</details>
 
 ## The museum of side quests
 
