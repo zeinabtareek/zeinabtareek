@@ -19,10 +19,11 @@ I build apps and teach software development. Give me a live-coding session and a
 | 📄 **[ATS Resume Builder](https://github.com/zeinabtareek/atsresume)**<br>Live résumé preview and A4 PDF. [Try it ↗](https://atsresume.vercel.app/) | 📱 **[Sticky Tabs](https://github.com/zeinabtareek/persistantnavbar)**<br>Keep the bottom bar on nested screens. |
 | 🧩 **[Cascading Dropdowns](https://github.com/zeinabtareek/apidropdown)**<br>Linked category menus in an Arabic RTL form. | 🕹️ **[Slider Button Fork](https://github.com/zeinabtareek/Slider-Button)**<br>Flutter swipe-to-confirm with a simpler drag track. |
 
-| What I build with | What I’m exploring |
+| Mobile & industries | Current backend & AI stack |
 | :--- | :--- |
-| **Flutter · Dart · BLoC · Firebase · REST / GraphQL** | **Python · FastAPI · SQLAlchemy · PostgreSQL** |
-| Government services · FinTech · Retail & E-commerce · Restaurant apps | OpenAI Python & Agents SDKs · Ollama / Gemma 4 · Kafka / NiFi / Spark |
+| **Flutter · Dart · BLoC · Firebase · REST / GraphQL** | **Backend:** Python · FastAPI · Docker |
+| Government services · FinTech · Retail & E-commerce · Restaurant apps | **AI agents:** OpenAI Python SDK · Ollama with Gemma 4 |
+| | **Optional:** Web scraping for permitted sources |
 
 <details>
 <summary><strong>🌱 Flutter starter projects</strong></summary>
