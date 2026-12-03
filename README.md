@@ -11,7 +11,7 @@ My career plan was to have a career plan. Then I built mobile apps, taught softw
 🇦🇪 **UAE** · 🇸🇦 **Saudi Arabia** · 🇯🇴 **Jordan** · 🇪🇬 **Egypt**  
 Based in **Abu Dhabi**. From Egypt, with work chapters in Jordan, Saudi Arabia, and the UAE.
 
-[LinkedIn](https://www.linkedin.com/in/zeinab-tarek-3538271b1/) · [Repositories](https://github.com/zeinabtareek?tab=repositories) · [Side Quest Lab](#the-side-quest-lab)
+[LinkedIn](https://www.linkedin.com/in/zeinab-tarek-3538271b1/) · [Repositories](https://github.com/zeinabtareek?tab=repositories) · [Side Quest Lab](#the-side-quest-lab) · [Industries](#industries-ive-built-for) · [Certifications](#project-management-training--certification)
 
 <p align="center">
   <img src="./assets/side-quest-stack.svg" width="100%" alt="Flutter and Android/iOS; Python with FastAPI and Pydantic; AI agents with OpenAI and Ollama; SQL and streaming.">
@@ -22,6 +22,13 @@ Based in **Abu Dhabi**. From Egypt, with work chapters in Jordan, Saudi Arabia, 
 I build **Flutter and Dart apps for Android and iOS**. I’ve worked on government and financial services products, from payments and digital onboarding to releases that need product, design, backend, QA, and operations to agree on what “ready” means.
 
 **My mobile toolkit:** Flutter, Dart, BLoC, Firebase, REST and GraphQL integrations, and the patience to find out why it’s slow on that one device.
+
+## Industries I’ve built for
+
+- 🏛️ **Government & Digital Public Services** · Citizen-facing services and digital government platforms.
+- 💳 **FinTech & Financial Services** · Payments, digital onboarding, and installment payments (BNPL).
+- 🛒 **Retail & E-commerce** · Online stores, merchant apps, and specialty retail, including swimming pool sales.
+- 🍽️ **Food & Beverage** · Mobile apps for restaurants.
 
 ## The side quest lab
 
@@ -49,6 +56,19 @@ These are hands-on experiments and learning projects. My professional experience
 4. **Data Science** · 2024
 
 </details>
+
+## Project management training & certification
+
+<img src="https://pmiuae.org/images/2026/November2026/Cambridge-education-logo.png" alt="Cambridge Education logo" width="105" align="right">
+
+### Cambridge Education · Dubai, UAE
+
+**[Project Management Professional (PMP®) Training](https://cambridgeeducation.net/pmi-project-management-professional-pmi-pmp)**  
+Completed in **2025**.
+
+### Project Management Institute (PMI)
+
+**[Project Management Professional (PMP®)](https://www.pmi.org/certifications/project-management-pmp/)** · Active certification.
 
 ## The museum of side quests
 
