@@ -16,8 +16,9 @@ I build apps and teach software development. Give me a live-coding session and a
 
 | | |
 | :--- | :--- |
-| 📄 **[ATS Resume Builder](https://github.com/zeinabtareek/atsresume)**<br>Live résumé preview and A4 PDF. [Try it ↗](https://atsresume.vercel.app/) | 📱 **[Sticky Tabs](https://github.com/zeinabtareek/persistantnavbar)**<br>Keep the bottom bar on nested screens. |
-| 🧩 **[Cascading Dropdowns](https://github.com/zeinabtareek/apidropdown)**<br>Linked category menus in an Arabic RTL form. | 🕹️ **[Slider Button Fork](https://github.com/zeinabtareek/Slider-Button)**<br>Flutter swipe-to-confirm with a simpler drag track. |
+| 📄 **[ATS Resume Studio](https://github.com/zeinabtareek/atsresume)**<br>Live résumé preview and A4 PDF. [Try it ↗](https://atsresume.vercel.app/) | 📱 **[Sticky Tabs](https://github.com/zeinabtareek/persistantnavbar)**<br>Keep the bottom bar visible on nested Flutter screens. |
+| 🧩 **[Dropdown Cascade](https://github.com/zeinabtareek/apidropdown)**<br>Linked category menus in an Arabic RTL Flutter form. | 🕹️ **[Swipe to Confirm](https://github.com/zeinabtareek/Slider-Button)**<br>Flutter fork with a simpler drag track. |
+| 🧪 **Appium QA Lab** · prototype<br>Android native UI and WebView testing. | 🔎 **Browser Data Lab** · prototype<br>Selenium and Streamlit experiments with structured web data. |
 
 | Mobile & industries | Current backend & AI stack |
 | :--- | :--- |
