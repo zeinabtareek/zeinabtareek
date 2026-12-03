@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Zeinab Tarek</title><desc id="desc">Mobile engineering, APIs and AI integration. Flutter expertise with Python and AI projects in progress.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b34"/><stop offset="1" stop-color="#153d47"/></linearGradient><linearGradient id="line"><stop stop-color="#50dbc2"/><stop offset="1" stop-color="#82a6ff"/></linearGradient></defs>
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+<g fill="none" stroke="#69dcc9" opacity=".13"><circle cx="1090" cy="70" r="130"/><circle cx="1090" cy="70" r="170"/><circle cx="1090" cy="70" r="210"/></g>
+<rect x="55" y="56" width="54" height="5" rx="2" fill="url(#line)"/>
+<text x="55" y="120" fill="#ffffff" font-family="Arial,sans-serif" font-size="49" font-weight="700">Zeinab Tarek</text>
+<text x="55" y="162" fill="#c8d9e9" font-family="Arial,sans-serif" font-size="23">Mobile Engineering · APIs · AI Integration</text>
+<text x="55" y="200" fill="#96b5c9" font-family="Arial,sans-serif" font-size="18">Build thoughtfully. Explain clearly. Keep learning.</text>
+<g font-family="Arial,sans-serif" font-size="15" fill="#d8f8f2">
+<rect x="55" y="234" width="130" height="34" rx="17" fill="#254752"/><text x="82" y="256">Flutter / Dart</text>
+<rect x="198" y="234" width="166" height="34" rx="17" fill="#254752"/><text x="220" y="256">Python / FastAPI</text>
+<rect x="377" y="234" width="172" height="34" rx="17" fill="#254752"/><text x="400" y="256">AI agent projects</text>
+</g>
+<g fill="#66e0c7"><circle cx="1020" cy="244" r="6"><animate attributeName="opacity" values=".25;1;.25" dur="4s" repeatCount="indefinite"/></circle><circle cx="1046" cy="244" r="6"><animate attributeName="opacity" values=".25;1;.25" dur="4s" begin="1s" repeatCount="indefinite"/></circle><circle cx="1072" cy="244" r="6"><animate attributeName="opacity" values=".25;1;.25" dur="4s" begin="2s" repeatCount="indefinite"/></circle></g></svg>
