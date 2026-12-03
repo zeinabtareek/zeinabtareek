@@ -10,24 +10,32 @@ I build mobile experiences and help teams connect product requirements, engineer
 
 [LinkedIn](https://www.linkedin.com/in/zeinab-tarek-3538271b1/) · [Explore my repositories](https://github.com/zeinabtareek?tab=repositories) · [Teaching](#teaching--knowledge-sharing)
 
-## What I bring
+## 📱 Flutter & mobile engineering
 
-- **Mobile engineering:** Flutter, Dart, BLoC, Android/iOS application development and performance troubleshooting.
+- **Mobile engineering:** Flutter, Dart, BLoC, cross-platform app development for Android and iOS and performance troubleshooting.
 - **Connected products:** REST and GraphQL integrations, Firebase, payment journeys and digital onboarding.
 - **Technical delivery:** collaboration across product, design, backend, QA and operations; integration triage, release readiness and handover.
 - **Teaching:** experience explaining application development through practical examples and guided coding.
 
-## Building my next chapter
+## 🔧 Currently building: Python backends & AI agents
 
-I'm extending my mobile engineering experience into **Python backend development and AI integration**, through hands-on personal projects:
+> **Current focus:** connecting a FastAPI backend to a tool-calling assistant, with Ollama for local models and OpenAI SDKs as a separate integration path.
 
-| Focus | Current work |
+| Track | What I'm working on |
 | --- | --- |
-| Python APIs | FastAPI, SQLAlchemy and SQLite; relational models for books, authors and reviews |
-| Local AI agents | Ollama and a Gemma model; exploring tool calling, tool organisation and API integration |
-| Data pipelines | Academic Kafka/NiFi pipeline with deduplication and data-type validation; Spark streaming exploration |
+| **Python backend** | Building REST APIs with **FastAPI**, **Pydantic** request and response schemas, and **SQLAlchemy**. My Bookstore API prototype uses **SQLite** to model books, authors and reviews. |
+| **Backend next steps** | Practicing **PostgreSQL**, database migrations, **pytest** API testing, authentication, **WebSockets** and **Docker**. |
+| **AI agents** | Prototyping local assistants with **Ollama** and [**Gemma 4**](https://ollama.com/library/gemma4). Exploring the **OpenAI Python SDK** and **OpenAI Agents SDK**, with a focus on tool calling, tool organization and structured outputs. |
+| **Data engineering** | Academic streaming project using **Kafka**, **NiFi** and **Spark Structured Streaming**, with deduplication and data validation. |
 
-These are **learning projects and prototypes**, alongside my professional mobile and delivery experience.
+The Python and AI work above is my hands-on learning track. My professional experience is in mobile engineering and technical delivery.
+
+## 🎓 Diplomas
+
+1. **Full-Stack Development** · 2018
+2. **Software Quality & Testing** · 2019
+3. **Flutter Development** · 2020
+4. **Data Science** · 2024
 
 ## Code to explore
 
