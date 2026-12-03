@@ -1,6 +1,7 @@
 # Hi, I’m Zeinab. I took the scenic route. ☕
 
-**Mobile Application Lead · Flutter for Android & iOS · MSc in AI in progress**
+**Mobile Application Lead · Flutter for Android & iOS · MSc in AI in progress**  
+**PMP® Certified (PMI)** · **Cambridge Education, Dubai:** PMP® training completed in **2025**
 
 I build apps and teach software development. Give me a live-coding session and a bug we can actually see over twenty slides any day. The second espresso still counts as the first.
 
@@ -45,6 +46,6 @@ These are early practice projects; older dependencies may need updating.
 
 | Cambridge Education · Dubai | Project Management Institute |
 | :--- | :--- |
-| <img src="https://pmiuae.org/images/2026/November2026/Cambridge-education-logo.png" width="74" alt="Cambridge Education logo"><br>[PMP® Training](https://cambridgeeducation.net/pmi-project-management-professional-pmi-pmp) · completed 2025 | [PMP®](https://www.pmi.org/certifications/project-management-pmp/) · active certification |
+| [PMP® Training](https://cambridgeeducation.net/pmi-project-management-professional-pmi-pmp) · completed 2025 | [PMP®](https://www.pmi.org/certifications/project-management-pmp/) · active certification |
 
 </details>
