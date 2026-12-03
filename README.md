@@ -31,10 +31,11 @@ These are **learning projects and prototypes**, alongside my professional mobile
 
 ## Code to explore
 
-A selection of public learning projects from my repositories:
+Selected public projects and earlier learning examples:
 
 | Repository | What to explore |
 | --- | --- |
+| [ATS Resume Builder](https://github.com/zeinabtareek/atsresume) | Resume-building web project with a Next.js/React interface, live preview and PDF export, described in the project README |
 | [Flutter Employee Database](https://github.com/zeinabtareek/employeesdb-flutter-3-sqlite) | Flutter and local SQLite storage; a legacy learning project |
 | [News App](https://github.com/zeinabtareek/newsapp) | Flutter application structure, a news screen and GetX |
 | [Movies App](https://github.com/zeinabtareek/moviesapp2) | Flutter UI, GetX and network-image packages |
