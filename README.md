@@ -1,34 +1,29 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Zeinab Tarek — Mobile Engineering, APIs and AI Integration" width="100%">
-</p>
+# Hi, I’m Zeinab. I took the scenic route. ☕
 
-# Hi, I'm Zeinab 👋
+**Flutter engineer for Android & iOS · Mobile Application Lead · Postgraduate student (MSc in Artificial Intelligence, in progress)**
 
-**Flutter Engineer · Mobile Application Lead · Software Development Instructor**
+My career plan was to have a career plan. Instead, I built mobile apps, taught software development, and started making AI agents call tools. I like to play with a new idea, test what happens when I use it wrong, and follow whatever question comes up next. Sometimes that becomes a project. Sometimes it becomes six open tabs and a second espresso I describe as “still my first coffee.”
 
-I build mobile experiences and help teams connect product requirements, engineering, APIs and delivery. Based in **Abu Dhabi, UAE**, my background spans financial services and government digital platforms.
+🇪🇬 **Egypt** is where I’m from. Work took me through 🇯🇴 **Jordan**, 🇸🇦 **Saudi Arabia**, and 🇦🇪 **the UAE**, where I’m now based in **Abu Dhabi**.
 
-[LinkedIn](https://www.linkedin.com/in/zeinab-tarek-3538271b1/) · [Explore my repositories](https://github.com/zeinabtareek?tab=repositories) · [Teaching](#teaching--knowledge-sharing)
+[LinkedIn](https://www.linkedin.com/in/zeinab-tarek-3538271b1/) · [Browse my repositories](https://github.com/zeinabtareek?tab=repositories) · [See what I’m experimenting with](#the-side-quest-lab)
 
-## 📱 Flutter & mobile engineering
+## What I do when it’s not a side quest
 
-- **Mobile engineering:** Flutter, Dart, BLoC, cross-platform app development for Android and iOS and performance troubleshooting.
-- **Connected products:** REST and GraphQL integrations, Firebase, payment journeys and digital onboarding.
-- **Technical delivery:** collaboration across product, design, backend, QA and operations; integration triage, release readiness and handover.
-- **Teaching:** experience explaining application development through practical examples and guided coding.
+I build **Flutter and Dart apps for Android and iOS**. I’ve worked on government and financial services products, from payments and digital onboarding to releases that need product, design, backend, QA, and operations to agree on what “ready” means.
 
-## 🔧 Currently building: Python backends & AI agents
+**My mobile toolkit:** Flutter, Dart, BLoC, Firebase, REST and GraphQL integrations, and the patience to find out why it’s slow on that one device.
 
-> **Current focus:** connecting a FastAPI backend to a tool-calling assistant, with Ollama for local models and OpenAI SDKs as a separate integration path.
+## The side quest lab
 
-| Track | What I'm working on |
+| Experiment | What I’m doing with it |
 | --- | --- |
-| **Python backend** | Building REST APIs with **FastAPI**, **Pydantic** request and response schemas, and **SQLAlchemy**. My Bookstore API prototype uses **SQLite** to model books, authors and reviews. |
-| **Backend next steps** | Practicing **PostgreSQL**, database migrations, **pytest** API testing, authentication, **WebSockets** and **Docker**. |
-| **AI agents** | Prototyping local assistants with **Ollama** and [**Gemma 4**](https://ollama.com/library/gemma4). Exploring the **OpenAI Python SDK** and **OpenAI Agents SDK**, with a focus on tool calling, tool organization and structured outputs. |
-| **Data engineering** | Academic streaming project using **Kafka**, **NiFi** and **Spark Structured Streaming**, with deduplication and data validation. |
+| **Python backend** | Building a bookstore REST API with **FastAPI**, **Pydantic**, **SQLAlchemy**, and **SQLite**. Books, authors, and reviews turned out to be a good excuse to finally get comfortable with ORM relationships. |
+| **AI agents** | Trying **tool calling** and **structured outputs** with **Ollama** and [**Gemma 4**](https://ollama.com/library/gemma4). Exploring the **OpenAI Python SDK** and **OpenAI Agents SDK** as another way to build tool-using assistants. |
+| **Backend next on my list** | **PostgreSQL**, migrations, **pytest**, authentication, **WebSockets**, and **Docker**. |
+| **Streaming data** | An academic project with **Kafka**, **NiFi**, and **Spark Structured Streaming**. The job: validate records, catch duplicates, and stop counting the same thing twice. |
 
-The Python and AI work above is my hands-on learning track. My professional experience is in mobile engineering and technical delivery.
+These are hands-on experiments and learning projects. My professional experience is in mobile engineering and technical delivery.
 
 ## 🎓 Diplomas
 
@@ -37,33 +32,16 @@ The Python and AI work above is my hands-on learning track. My professional expe
 3. **Flutter Development** · 2020
 4. **Data Science** · 2024
 
-## Code to explore
+## The museum of side quests
 
-Selected public projects and earlier learning examples:
+- [**Flutter Employee Database**](https://github.com/zeinabtareek/employeesdb-flutter-3-sqlite): a small Flutter app with local SQLite storage.
+- [**News App**](https://github.com/zeinabtareek/newsapp) and [**Movies App**](https://github.com/zeinabtareek/moviesapp2): earlier Flutter experiments with app structure, GetX, and UI.
+- [**ATS Resume Builder**](https://github.com/zeinabtareek/atsresume): a web detour with Next.js, live preview, and PDF export.
 
-| Repository | What to explore |
-| --- | --- |
-| [ATS Resume Builder](https://github.com/zeinabtareek/atsresume) | Resume-building web project with a Next.js/React interface, live preview and PDF export, described in the project README |
-| [Flutter Employee Database](https://github.com/zeinabtareek/employeesdb-flutter-3-sqlite) | Flutter and local SQLite storage; a legacy learning project |
-| [News App](https://github.com/zeinabtareek/newsapp) | Flutter application structure, a news screen and GetX |
-| [Movies App](https://github.com/zeinabtareek/moviesapp2) | Flutter UI, GetX and network-image packages |
+A few of these are old enough that the dependencies may want a word.
 
-Some repositories are older exercises and may require dependency updates. They are presented as learning examples, not current production releases.
+## Explain it like I’m going to build it
 
-## Teaching & knowledge sharing
-
-I have worked as a software development instructor. I enjoy making technical ideas easier to understand through live coding, small examples and practical debugging.
-
-**Teaching interests:** Flutter and Dart, application structure, API integration and debugging.
-
-My next portfolio additions focus on short lesson excerpts, the code demonstrated in each lesson, and notes that help learners reproduce the result.
-
-## How I work
-
-Understand the problem → build a small working version → verify behaviour → document what changed.
-
-I value readable code, clear ownership and useful progress. I'm interested in **Flutter/mobile engineering, technical delivery and opportunities that combine mobile products with AI-powered services**.
-
----
+I’ve taught software development, and live coding is my favorite way to explain something. Give me a small example and a bug we can actually see over twenty slides any day.
 
 **Arabic:** native · **English:** professional
