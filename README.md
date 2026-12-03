@@ -24,6 +24,7 @@ Based in **Abu Dhabi**. From Egypt, with work chapters in Jordan, Saudi Arabia, 
 | 📄 **[ATS Resume Builder](https://github.com/zeinabtareek/atsresume)** | Write a résumé, preview edits live, save or restore JSON, and print an A4 PDF. **[Try the live app ↗](https://atsresume.vercel.app/)** |
 | 📱 **[Sticky Tabs · Flutter Navigation](https://github.com/zeinabtareek/persistantnavbar)** | Open a details page inside a tab and keep the bottom navigation visible. Includes a two-screen diagram and the route to try. |
 | 🕹️ **[Slider Button · Flutter Fork](https://github.com/zeinabtareek/Slider-Button)** | Swipe-to-confirm with simplified drag-track sizing and a streamlined example. The completion action runs after a successful swipe. |
+| 🧩 **[Cascading Dropdowns for Flutter](https://github.com/zeinabtareek/apidropdown)** | Arabic RTL form with linked category and subcategory menus, plus a visual guide to extending the pattern to an API. |
 
 **Automation lab notes:** Android UI testing across native screens and embedded WebViews with Appium; browser data extraction experiments with Selenium and Streamlit.
 
