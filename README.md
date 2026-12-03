@@ -11,11 +11,21 @@ My career plan was to have a career plan. Then I built mobile apps, taught softw
 🇦🇪 **UAE** · 🇸🇦 **Saudi Arabia** · 🇯🇴 **Jordan** · 🇪🇬 **Egypt**  
 Based in **Abu Dhabi**. From Egypt, with work chapters in Jordan, Saudi Arabia, and the UAE.
 
-[LinkedIn](https://www.linkedin.com/in/zeinab-tarek-3538271b1/) · [Repositories](https://github.com/zeinabtareek?tab=repositories) · [Side Quest Lab](#the-side-quest-lab) · [Industries](#industries-ive-built-for) · [Certifications](#project-management-training--certification)
+[LinkedIn](https://www.linkedin.com/in/zeinab-tarek-3538271b1/) · [Featured Projects](#featured-projects) · [Repositories](https://github.com/zeinabtareek?tab=repositories) · [Side Quest Lab](#the-side-quest-lab) · [Industries](#industries-ive-built-for) · [Certifications](#project-management-training--certification)
 
 <p align="center">
   <img src="./assets/side-quest-stack.svg" width="100%" alt="Flutter and Android/iOS; Python with FastAPI and Pydantic; AI agents with OpenAI and Ollama; SQL and streaming.">
 </p>
+
+## Featured projects
+
+| Project | What it does |
+| --- | --- |
+| 📄 **[ATS Resume Builder](https://github.com/zeinabtareek/atsresume)** | Write a résumé, preview edits live, save or restore JSON, and print an A4 PDF. **[Try the live app ↗](https://atsresume.vercel.app/)** |
+| 📱 **[Sticky Tabs · Flutter Navigation](https://github.com/zeinabtareek/persistantnavbar)** | Open a details page inside a tab and keep the bottom navigation visible. Includes a two-screen diagram and the route to try. |
+| 🕹️ **[Slider Button · Flutter Fork](https://github.com/zeinabtareek/Slider-Button)** | Swipe-to-confirm with simplified drag-track sizing and a streamlined example. The completion action runs after a successful swipe. |
+
+**Automation lab notes:** Android UI testing across native screens and embedded WebViews with Appium; browser data extraction experiments with Selenium and Streamlit.
 
 ## What I do when it’s not a side quest
 
@@ -74,7 +84,6 @@ Completed in **2025**.
 
 - [**Flutter Employee Database**](https://github.com/zeinabtareek/employeesdb-flutter-3-sqlite): a small Flutter app with local SQLite storage.
 - [**News App**](https://github.com/zeinabtareek/newsapp) and [**Movies App**](https://github.com/zeinabtareek/moviesapp2): earlier Flutter experiments with app structure, GetX, and UI.
-- [**ATS Resume Builder**](https://github.com/zeinabtareek/atsresume): a web detour with Next.js, live preview, and PDF export.
 
 A few of these are old enough that the dependencies may want a word.
 
